@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>المنيو</title>
+<meta name="theme-color" content="#14234B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet">
+<script src="config.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--p:#14234B;--a:#3FD3DB;--ad:#1BAFB9;--bg:#FFF7EC;--pr:#8A4B23;--muted:#5B6787}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--p);min-height:100vh;padding-bottom:110px}
+.wrap{max-width:560px;margin:0 auto}
+header{background:linear-gradient(165deg,#6FE4EA,var(--a) 45%,var(--ad));padding:calc(28px + env(safe-area-inset-top)) 20px 64px;text-align:center;border-radius:0 0 34px 34px}
+header img{height:64px;max-width:80%}
+header h1{font-size:15px;font-weight:800;margin-top:10px;opacity:.85}
+.card{margin:-44px 16px 0;background:var(--p);color:#fff;border-radius:24px;padding:18px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 14px 30px rgba(20,35,75,.25);position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(63,211,219,.18);left:-50px;bottom:-90px}
+.card .t{flex:1;position:relative;z-index:1}
+.card b{font-size:18px;font-weight:900;display:block}
+.card span{font-size:14px;color:#C5D0F0;font-weight:700}
+.card a,.card button{position:relative;z-index:1;background:var(--a);color:var(--p);font:900 15px 'Cairo';border:0;border-radius:999px;padding:10px 16px;text-decoration:none;white-space:nowrap}
+.card .soon{background:rgba(255,255,255,.15);color:#fff}
+.branches{display:flex;gap:8px;overflow-x:auto;padding:18px 16px 4px;scrollbar-width:none}
+.branches::-webkit-scrollbar{display:none}
+.br{flex:0 0 auto;background:#fff;border:1.5px solid #EADBC6;border-radius:16px;padding:8px 14px;color:var(--p)}
+.br>a{text-decoration:none;color:inherit;display:block}
+.br b{font-size:14px;font-weight:900;display:block}
+.br span{font-size:12px;color:var(--muted);font-weight:700}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,247,236,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:0 0 auto;font-weight:800;font-size:15px;padding:8px 16px;border-radius:999px;background:#fff;color:var(--p);text-decoration:none;border:1.5px solid #EADBC6}
+nav a.on{background:var(--p);color:#fff;border-color:var(--p)}
+section{padding:6px 16px 4px}
+section h2{font-size:22px;font-weight:900;margin:16px 4px 6px}
+.item{display:flex;gap:14px;align-items:center;background:#fff;border-radius:20px;padding:12px;margin-top:10px;box-shadow:0 4px 14px rgba(138,75,35,.07)}
+.item .img{width:78px;height:78px;flex:0 0 78px;border-radius:16px;background:#F6E3CC;display:flex;align-items:center;justify-content:center}
+.item .img img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+.item .tx{flex:1;min-width:0}
+.item .nm{font-weight:900;font-size:17px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:900;background:var(--a);color:var(--p);padding:1px 8px;border-radius:999px}
+.item .ds{font-size:13.5px;color:var(--muted);font-weight:600;line-height:1.5;margin-top:2px}
+.item .pr{font-weight:900;font-size:16px;color:var(--pr);white-space:nowrap}
+.item .en{font-size:12px;font-weight:700;color:#9AA3BD;direction:ltr;text-align:right}
+.sz{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sz span{font-size:12.5px;font-weight:800;background:#FFF3E2;border:1px solid #F0DEC5;border-radius:10px;padding:3px 9px;color:var(--p);white-space:nowrap}
+.sz b{color:var(--pr);font-weight:900;margin-right:4px}
+.note{margin:2px 4px 0;font-size:13px;font-weight:700;color:var(--muted);background:#fff;border-right:4px solid var(--a);border-radius:10px;padding:8px 12px}
+.br a.tel{display:inline-block;margin-top:4px;font-size:12px;font-weight:800;color:var(--ad);text-decoration:none;direction:ltr}
+.soc{display:flex;justify-content:center;gap:10px;margin-bottom:10px}
+.soc a{background:#fff;border:1.5px solid #EADBC6;border-radius:999px;padding:6px 14px;color:var(--p);font-weight:800;text-decoration:none;font-size:13px}
+footer{text-align:center;color:var(--muted);font-size:13px;font-weight:700;padding:26px 16px}
+.fab{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));z-index:9;width:calc(100% - 32px);max-width:528px;background:var(--p);color:#fff;border-radius:20px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;text-decoration:none;box-shadow:0 12px 30px rgba(20,35,75,.35)}
+.fab b{font-size:16px;font-weight:900}
+.fab span{background:var(--a);color:var(--p);font-weight:900;font-size:14px;padding:7px 14px;border-radius:999px}
+.fab.hide{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img id="logo" alt=""><h1 id="sub">المنيو · كل الفروع</h1></header>
+  <div class="card"><div class="t"><b id="ctitle"></b><span id="ctext"></span></div><span id="cbtn"></span></div>
+  <div class="branches" id="branches"></div>
+  <nav id="nav"></nav>
+  <main id="menu"></main>
+  <footer id="foot"></footer>
+</div>
+<a class="fab hide" id="fab"><b>احفظ بطاقتك في المحفظة</b><span>أضف ＋</span></a>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="i-roll" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#D9A066" stroke="#8A4B23" stroke-width="4"/><path d="M50 50 m0 -4 a4 4 0 1 1 -4 4 a10 10 0 0 1 10 -10 a16 16 0 0 1 16 16 a22 22 0 0 1 -22 22 a28 28 0 0 1 -28 -28 a34 34 0 0 1 34 -34" fill="none" stroke="#8A4B23" stroke-width="5" stroke-linecap="round"/><path d="M22 36 q10 -8 20 0 t20 0 t20 0" fill="none" stroke="#FFFDF8" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="i-mini" viewBox="0 0 100 100"><circle cx="35" cy="58" r="24" fill="#D9A066" stroke="#8A4B23" stroke-width="4"/><circle cx="66" cy="42" r="24" fill="#D9A066" stroke="#8A4B23" stroke-width="4"/><path d="M50 38 q8 -6 16 0 t16 0M20 54 q8 -6 16 0 t14 0" fill="none" stroke="#FFFDF8" stroke-width="6" stroke-linecap="round"/></symbol>
+  <symbol id="i-bites" viewBox="0 0 100 100"><path d="M26 40 h48 l-6 46 a5 5 0 0 1 -5 4 h-26 a5 5 0 0 1 -5 -4z" fill="#FFFDF8" stroke="#14234B" stroke-width="4"/><circle cx="38" cy="34" r="10" fill="#D9A066" stroke="#8A4B23" stroke-width="3"/><circle cx="56" cy="30" r="11" fill="#D9A066" stroke="#8A4B23" stroke-width="3"/><circle cx="66" cy="38" r="8" fill="#D9A066" stroke="#8A4B23" stroke-width="3"/><path d="M30 28 q20 -8 40 4" fill="none" stroke="#FFFDF8" stroke-width="5" stroke-linecap="round"/><rect x="32" y="56" width="36" height="12" rx="3" fill="#3FD3DB"/></symbol>
+  <symbol id="i-box" viewBox="0 0 100 100"><path d="M14 40 l36 -16 l36 16 v38 l-36 14 l-36 -14z" fill="#3FD3DB" stroke="#14234B" stroke-width="4"/><path d="M14 40 l36 14 l36 -14M50 54 v38" fill="none" stroke="#14234B" stroke-width="4"/><rect x="58" y="60" width="20" height="10" rx="2" fill="#14234B" transform="rotate(-20 68 65)"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 100 100"><path d="M24 34 h48 l-5 50 a6 6 0 0 1 -6 5 h-26 a6 6 0 0 1 -6 -5z" fill="#FFFDF8" stroke="#14234B" stroke-width="4"/><rect x="20" y="24" width="56" height="11" rx="5" fill="#14234B"/><path d="M72 46 h6 a8 8 0 0 1 0 16 h-8" fill="none" stroke="#14234B" stroke-width="4"/><rect x="32" y="52" width="32" height="14" rx="3" fill="#3FD3DB"/></symbol>
+  <symbol id="i-choco" viewBox="0 0 100 100"><use href="#i-roll"/><path d="M24 40 q6 12 12 0 q6 14 12 0 q6 12 12 0 q6 14 12 0 q4 8 6 2" fill="none" stroke="#4A2614" stroke-width="7" stroke-linecap="round"/></symbol>
+  <symbol id="i-pecan" viewBox="0 0 100 100"><use href="#i-roll"/><g fill="#7A3E17"><ellipse cx="38" cy="44" rx="7" ry="4" transform="rotate(-20 38 44)"/><ellipse cx="58" cy="38" rx="7" ry="4" transform="rotate(25 58 38)"/><ellipse cx="62" cy="60" rx="7" ry="4" transform="rotate(-10 62 60)"/><ellipse cx="42" cy="64" rx="7" ry="4" transform="rotate(30 42 64)"/></g></symbol>
+  <symbol id="i-chill" viewBox="0 0 100 100"><path d="M28 38 h44 l-5 48 a5 5 0 0 1 -5 4 h-24 a5 5 0 0 1 -5 -4z" fill="#F4EDE4" stroke="#14234B" stroke-width="4"/><path d="M30 56 h40 l-3 30 a5 5 0 0 1 -5 4 h-24 a5 5 0 0 1 -5 -4z" fill="#6B4630"/><path d="M26 38 q4 -16 14 -14 q4 -10 14 -6 q10 -6 16 4 q8 2 4 16z" fill="#fff" stroke="#14234B" stroke-width="3"/><rect x="38" y="24" width="6" height="5" fill="#3a2a22"/><rect x="54" y="20" width="6" height="5" fill="#3a2a22"/><path d="M58 18 l6 -14" stroke="#14234B" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="i-combo" viewBox="0 0 100 100"><g transform="translate(-6 6) scale(.62)"><use href="#i-cup"/></g><g transform="translate(40 30) scale(.6)"><use href="#i-roll"/></g></symbol>
+  <symbol id="i-iced" viewBox="0 0 100 100"><path d="M28 30 h44 l-5 56 a5 5 0 0 1 -5 4 h-24 a5 5 0 0 1 -5 -4z" fill="#C9F4F6" stroke="#14234B" stroke-width="4"/><path d="M30 50 h40 l-3 36 a5 5 0 0 1 -5 4 h-24 a5 5 0 0 1 -5 -4z" fill="#B07A4B"/><rect x="38" y="40" width="10" height="10" rx="2" fill="#fff" opacity=".9"/><rect x="52" y="44" width="10" height="10" rx="2" fill="#fff" opacity=".9"/><path d="M58 30 l8 -20" stroke="#14234B" stroke-width="5" stroke-linecap="round"/><path d="M26 30 q24 -12 48 0" fill="#FFFDF8" stroke="#14234B" stroke-width="3"/></symbol>
+</defs></svg>
+
+<script>
+const S = window.SHOP, $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const r = document.documentElement.style;
+r.setProperty('--p', S.colors.primary); r.setProperty('--a', S.colors.accent);
+r.setProperty('--ad', S.colors.accentDark); r.setProperty('--bg', S.colors.bg); r.setProperty('--pr', S.colors.price);
+document.title = 'المنيو · ' + S.nameAr;
+$('logo').src = S.logo; $('logo').alt = S.name;
+$('ctitle').textContent = S.cardTitle; $('ctext').textContent = S.cardText;
+if (S.cardUrl) {
+  $('cbtn').innerHTML = `<a href="${esc(S.cardUrl)}">أضف للمحفظة</a>`;
+  $('fab').href = S.cardUrl; $('fab').classList.remove('hide');
+} else {
+  $('cbtn').innerHTML = `<button class="soon" disabled>قريبًا</button>`;
+}
+$('branches').innerHTML = S.branches.map(b =>
+  `<div class="br"><a href="${esc(b.maps)}" target="_blank" rel="noopener"><b>📍 ${esc(b.name)}</b><span>${esc(b.area)}</span></a>${b.phone ? `<a class="tel" href="tel:${esc(b.phone)}">📞 ${esc(b.phone)}</a>` : ''}</div>`).join('');
+$('nav').innerHTML = S.menu.map((c, i) => `<a href="#c${i}" class="${i ? '' : 'on'}">${esc(c.cat)}</a>`).join('');
+const show = S.showPrices !== false;
+$('menu').innerHTML = S.menu.map((c, i) => `<section id="c${i}"><h2>${esc(c.cat)}</h2>${c.note ? `<div class="note">${esc(c.note)}</div>` : ''}` + c.items.map(it => `
+  <div class="item">
+    <div class="img">${it.img ? `<img src="${esc(it.img)}" alt="" loading="lazy">` : `<svg width="62" height="62"><use href="#i-${esc(it.icon || 'roll')}"/></svg>`}</div>
+    <div class="tx"><div class="nm">${esc(it.name)}${it.tag ? `<span class="tag">${esc(it.tag)}</span>` : ''}</div>${it.en ? `<div class="en">${esc(it.en)}</div>` : ''}${it.desc ? `<div class="ds">${esc(it.desc)}</div>` : ''}
+      ${it.sizes ? `<div class="sz">${it.sizes.map(([l, p]) => `<span>${esc(l)}${show ? `<b>${esc(p)}</b>` : ''}</span>`).join('')}</div>` : ''}</div>
+    ${show && it.price != null ? `<div class="pr">${esc(it.price)} ${esc(S.currency)}</div>` : ''}
+  </div>`).join('') + `</section>`).join('');
+$('foot').innerHTML = (S.social || []).length ? `<div class="soc">${S.social.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ${esc(s.handle)}</a>`).join('')}</div>` : '';
+$('foot').insertAdjacentText('beforeend', S.nameAr + ' · الأسعار بالدينار الليبي');
+// highlight active category while scrolling
+const links = [...document.querySelectorAll('nav a')];
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id));
+    document.querySelector('nav a.on')?.scrollIntoView({inline: 'center', block: 'nearest', behavior: 'smooth'}); }
+}), {rootMargin: '-130px 0px -60% 0px'});
+document.querySelectorAll('section').forEach(s => io.observe(s));
+</script>
+</body>
+</html>
