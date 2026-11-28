@@ -27,7 +27,7 @@ window.SHOP = {
   ],
 
   branches: [
-    { name: "فرع بلعون",         area: "الطريق الدائري الثالث، بلعون", phone: "0914561919", maps: "https://maps.google.com/?q=Cinnabon+Balaoun+Benghazi" },
+    { name: "فرع بلعون",         area: "الطريق الدائري الثالث، بلعون", phone: "0914561919", maps: "https://maps.app.goo.gl/Ju1ujUBdRRQK5QnZ8" },
     { name: "فرع فينيسيا",       area: "الطريق الدائري الرابع، فينيسيا", phone: "0915633131", maps: "https://maps.app.goo.gl/PYnxahFZjfAEniVu6" },
     { name: "فرع شارع المركبات", area: "شارع المركبات، بنغازي",        phone: "",           maps: "https://maps.google.com/?q=Cinnabon+Markabat+Benghazi" }
   ],
